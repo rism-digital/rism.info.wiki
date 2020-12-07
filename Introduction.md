@@ -81,3 +81,9 @@ The website is multi-lingual. The default language in English, with German and F
 For example, the page `publications.en.md` and `publications.de.md` are accessible under [(https://www.rism.info/publications.html](https://stage.rism.info/publications.html) for the first one (English) and under [(https://www.rism.info/de/publications.html](https://stage.rism.info/de/publications.html) for the second (German).
 
 If a translation is not available, the English is used as fallback. For example, the page [(https://www.rism.info/fr/publications.html](https://stage.rism.info/fr/publications.html) show the English version because no `publications.fr.md` page exsits. However, the will user remain in the French part of the website when he will navigate further.
+
+### Links
+
+Links referring to other pages in the website are translated automatically and no language prefix should be inserted. For example in `publications.de.md`, the link to the `/de/community/sigla.html` page is simply given by `[link](/community/sigla.html)`, and the `/de/` prefix will be added automatically be the site generator.
+
+If for some reason there is a need to have a link **not** translated, the a ' ' should be added before it with `[link]( /community/sigla.html)`
