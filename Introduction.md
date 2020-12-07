@@ -10,13 +10,24 @@ Usually, there is one file per language (e.g., `home.en.md` for the English vers
 
 ### News
 
-All the news are store in the [_posts](../tree/staging/_posts) directory. The news are organized by language (`en`, `de`, `fr`) and grouped by year-month (`2020-12`). Each news is one Markdown file. See [[News]] from more details about the organization of the News.
+All the news are store in the [`_posts`](../tree/staging/_posts) directory. The news are organized by language (`en`, `de`, `fr`) and grouped by year-month (`2020-12`). Each news is one Markdown file. See [[News]] from more details about the organization of the News.
 
 ### Resources
 
+All resource files (images, pdf) are stored the `images` and `resources` directories. It is recommended to keep a directory structure mapping the one of the pages using or referring resource files. For example, images in the `community` pages are to be stored in a `images/community` directory. 
+
+News images are stored in `images/news` and grouped be year-month (`2020-12`).
+
+#### Resources migrated from the old website
+
+Images and resources migrated from the old website are in `resources-old-website`. Images of the news of the old website are in `images/news-old-webiste`. No new additional files should be added in these directories.
 
 ### Other files
 
-[./_data](../tree/staging/_data)
+The [`_data`](../tree/staging/_data) contains various configuration files:
+* the `navigation.yml` file stores the top-level menu bar of the website 
+* the `locales.yml` file stores some translations
+* the `categories.yml` file stores the news categories and their translations
+* all other `*.yml` files store submenus to be displayed as a sidebar
 
 This directory contains 
