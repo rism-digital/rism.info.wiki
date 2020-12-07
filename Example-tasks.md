@@ -15,3 +15,8 @@
 ![image](https://user-images.githubusercontent.com/689412/101368082-05a00880-38a7-11eb-9cda-f6ae69452fa2.png)
 
 5. Click "Propose changes"
+
+6. Open a pull request that will submit the changes to the *staging* branch by clicking "Create pull request"
+
+![image](https://user-images.githubusercontent.com/689412/101368573-9840a780-38a7-11eb-8ace-a43781c57324.png)
+
