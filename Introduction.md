@@ -59,7 +59,10 @@ The items of the front matter are:
 
 In addition to Markdown, we use a couple of additional templates. One of them is `image` for showing small images at the top left or top right of a text paragraph. It should be called with:
 ```md
-{% image file="/path/to/the/image.png" pos="left" %}
+{% image file="/path/to/the/image.png" pos="right" %}
+
+The Editorial Center (Zentralredaktion) is the contact point for participants [...]
 ```
 This need to be placed before the paragraph, and will yield the following layout:
-![image-template](wiki/images/image-template.png)
+
+![image](https://user-images.githubusercontent.com/689412/101348843-a03f1e00-388c-11eb-9cd7-e88e4b2ff2a9.png)
