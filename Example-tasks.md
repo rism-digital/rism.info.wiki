@@ -4,7 +4,7 @@
 
 
 
-2. In GitHub, open the file for editing
+2. Open the file for editing by clicking on the pencil button
 
 ![image](https://user-images.githubusercontent.com/689412/101367407-69760180-38a6-11eb-8176-a712269c85e6.png)
 
