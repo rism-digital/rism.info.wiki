@@ -2,7 +2,7 @@
 
 The management of the website makes use of branches - see [here](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-branches) for an introduction on branches in Git and GitHub.
 
-The default branch is `staging`, which is the branch were all the editing is gathered before their publications. The website for the `staging` branch is built every time a change is made to the content in that branch and published under `https://stage.rism.info`. Updating the website takes a couple of minutes and can be follow under the [Actions](https://github.com/rism-digital/rism.info/actions) of the repository. Since this is meant to be accessible only for review, the access to this website is password protected.
+The default branch is `staging`, which is the branch were all the editing is gathered before their publications. The website for the `staging` branch is built every time a change is made to the content in that branch and published under `https://stage.rism.info`. Updating the website takes a couple of minutes and can be follow under the [Actions](https://github.com/rism-digital/rism.info/actions) of the repository. Since the staging site is meant to be accessible only for review, its access is password protected.
 
 Once the content of the `staging` branch is ready to be published, the branch is *merged* into  the `master` branch, which holds to content of the website published under `https://www.rism.info`. The merge triggers the website to be updated.
 
