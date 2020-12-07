@@ -3,3 +3,4 @@
   * [[Syntax|Introduction#syntax]]
   * [[Translations|Introduction#translations]]
 * [[Workflow]]
+* [[Example tasks]]
