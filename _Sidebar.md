@@ -1,4 +1,5 @@
 * [[Introduction]]
   * [[Structure|Introduction#structure]]
   * [[Syntax|Introduction#syntax]]
+  * [[Translations|Introduction#translations]]
 * [[Workflow]]
