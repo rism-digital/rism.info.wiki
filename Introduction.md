@@ -24,10 +24,10 @@ Images and resources migrated from the old website are in `resources-old-website
 
 ### Other files
 
-The [`_data`](../tree/staging/_data) contains various configuration files:
+The [`_data`](../tree/staging/_data) directory contains various configuration files:
 * the `navigation.yml` file stores the top-level menu bar of the website 
 * the `locales.yml` file stores some translations
 * the `categories.yml` file stores the news categories and their translations
 * all other `*.yml` files store submenus to be displayed as a sidebar
 
-This directory contains 
+The [`_includes/sidepanels`](../tree/staging/_includes/sidepanels) directory contains the files for the sidepanels to be displayed on corresponding layouts (e.g., `organisation`, `publicationes`)
