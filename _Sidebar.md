@@ -1,5 +1,4 @@
 * [[Introduction]]
   * [[Structure|Introduction#structure]]
   * [[Syntax|Introduction#syntax]]
-  * [[Workflow|Introduction#workflow]]
-* [[Markdown]]
+* [[Workflow]]
