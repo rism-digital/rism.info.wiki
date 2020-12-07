@@ -30,4 +30,36 @@ The [`_data`](../tree/staging/_data) directory contains various configuration fi
 * the `categories.yml` file stores the news categories and their translations
 * all other `*.yml` files store submenus to be displayed as a sidebar
 
-The [`_includes/sidepanels`](../tree/staging/_includes/sidepanels) directory contains the files for the sidepanels to be displayed on corresponding layouts (e.g., `organisation`, `publicationes`)
+The [`_includes/sidepanels`](../tree/staging/_includes/sidepanels) directory contains the files for the sidepanels to be displayed on corresponding layout template (e.g., `organisation`, `publicationes`).
+
+## Syntax and Site Generator
+
+### Markdown
+
+Most of the content of the website is in Markdown. Checkout the [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a good introduction to the syntax.
+
+### Jekyll
+
+The site generator is [Jekyll](https://jekyllrb.com/), which compile the content of this repository into the website. File to be processed by Jekyll include a front matter delimited with `---`. It typically looks like:
+```yaml
+---
+title: RISM
+layout: home-rism-info
+lang: en
+permalink: /index.html
+---
+```
+The items of the front matter are:
+* `title:` the title of the page in the language of the page
+* `layout:` the layout template for that page, typically corresponding to the section (e.g., `community`, `publications`)
+* `lang:` the language of the page
+* `permalink:` the url for the page, always to be given *without* the language prefix. That is, the value `/index.html` with yield the page `https://www.rism.info/index.html` for `en` (because it is the default language of the website) and `https://www.rism.info/de/index.html` if the language is `de`.
+
+#### Additional templates
+
+In addition to Markdown, we use a couple of additional templates. One of them is `image` for showing small images at the top left or top right of a text paragraph. It should be called with:
+```md
+{% image file="/path/to/the/image.png" pos="left" %}
+```
+This need to be placed before the paragraph, and will yield the following layout:
+![](/images/image-template.png)
