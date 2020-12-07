@@ -1,4 +1,4 @@
-## Modify the Text of a Page
+## Modifying the Text of a Page
 
 1. Locate the file in the GitHub repository
 
