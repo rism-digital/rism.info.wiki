@@ -73,3 +73,9 @@ In some cases, it is desirable to open links in a new window. For this you need 
 ```markdown
 This [link](http://example.com){:target="_blank"} will open in a new window.
 ```
+
+## Translations
+
+The website is multi-lingual. The default language in English, with German and French as other possible languages. This means that for every url (e.g., `permalink` in the front matter), the page will exist as is for the English, and under a prefix `/xx` for a translation (respectively `de` or `fr`).
+
+For example, the page `organisation.en.md` and `organisation.de.md` are accessible under [(https://www.rism.info/organisation.html](https://stage.rism.info/organisation.html) for the first one (English) and under [(https://www.rism.info/de/organisation.html](https://stage.rism.info/organisation.html) for the second (German).
