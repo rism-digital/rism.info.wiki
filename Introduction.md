@@ -4,9 +4,9 @@ The content of the website is entirely stored in this GitHub repository. This in
 
 ### Pages
 
-Pages of the website are stored directly in the repository at the root level (e.g. `home.en.md`, or `community.en.md`) or in sub-directories (e.g., `community/muscat.en.md`). Most pages are in Markdown, with a `.md` extension. See [[Translations]] for more information about it.
+Pages of the website are stored directly in the repository at the root level (e.g. `home.en.md`, or `community.en.md`) or in sub-directories (e.g., `community/muscat.en.md`). Most pages are in Markdown, with a `.md` extension. See [syntax](#syntax) below for more information about it.
 
-Usually, there is one file per language (e.g., `home.en.md` for the English version, and `home.de.md` for the German one). See [[#translations]] below for more information about it.
+Usually, there is one file per language (e.g., `home.en.md` for the English version, and `home.de.md` for the German one). See [translations](#translations) below for more information about it.
 
 ### News
 
