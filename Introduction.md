@@ -79,3 +79,5 @@ This [link](http://example.com){:target="_blank"} will open in a new window.
 The website is multi-lingual. The default language in English, with German and French as other possible languages. This means that for every url (e.g., `permalink` in the front matter), the page will exist as is for the English, and under a prefix `/xx` for a translation (respectively `de` or `fr`).
 
 For example, the page `publications.en.md` and `publications.de.md` are accessible under [(https://www.rism.info/publications.html](https://stage.rism.info/publications.html) for the first one (English) and under [(https://www.rism.info/de/publications.html](https://stage.rism.info/de/publications.html) for the second (German).
+
+If a translation is not available, the English is used as fallback. For example, the page [(https://www.rism.info/fr/publications.html](https://stage.rism.info/fr/publications.html) show the English version because no `publications.fr.md` page exsits. However, the will user remain in the French part of the website when he will navigate further.
