@@ -62,4 +62,4 @@ In addition to Markdown, we use a couple of additional templates. One of them is
 {% image file="/path/to/the/image.png" pos="left" %}
 ```
 This need to be placed before the paragraph, and will yield the following layout:
-![](/wiki/images/image-template.png)
+![image-template](wiki/images/image-template.png)
