@@ -14,7 +14,7 @@ All the news are store in the [`_posts`](../tree/staging/_posts) directory. The 
 
 ### Resources
 
-All resource files (images, pdf) are stored the `images` and `resources` directories. It is recommended to keep a directory structure mapping the one of the pages using or referring resource files. For example, images in the `community` pages are to be stored in a `images/community` directory. 
+All resource files (images, pdf) are stored the [`images`](../tree/staging/images) and [`resources`](../tree/staging/resources) directories. It is recommended to keep a directory structure mapping the one of the pages using or referring resource files. For example, images in the `community` pages are to be stored in a `images/community` directory. 
 
 News images are stored in `images/news` and grouped be year-month (`2020-12`).
 
