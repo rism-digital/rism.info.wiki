@@ -1,4 +1,4 @@
-## Structure of the Repository
+## Structure
 
 The content of the website is entirely stored in this GitHub repository. This includes a complete history of all the changes.
 
@@ -32,7 +32,7 @@ The [`_data`](../tree/staging/_data) directory contains various configuration fi
 
 The [`_includes/sidepanels`](../tree/staging/_includes/sidepanels) directory contains the files for the sidepanels to be displayed on corresponding layout template (e.g., `organisation`, `publicationes`).
 
-## Syntax and Site Generator
+## Syntax
 
 ### Markdown
 
@@ -73,3 +73,5 @@ In some cases, it is desirable to open links in a new window. For this you need 
 ```markdown
 This [link](http://example.com){:target="_blank"} will open in a new window.
 ```
+
+## Hosting
