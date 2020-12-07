@@ -5,3 +5,4 @@
 * [[Workflow]]
 * [[Example tasks]]
   * [[Modify the Text of a Page|Example-tasks#modify-the-text-of-a-page]]
+  * [[Add a News|Example-tasks#add-a-news]]
