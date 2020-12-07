@@ -84,6 +84,6 @@ If a translation is not available, the English is used as fallback. For example,
 
 ### Links
 
-Links referring to other pages in the website are translated automatically and no language prefix should be inserted. For example in `publications.de.md`, the link to the `/de/community/sigla.html` page is simply given by `[link](/community/sigla.html)`, and the `/de/` prefix will be added automatically be the site generator.
+Links referring to other pages in the website are translated automatically and no language prefix should be inserted. For example, in `publications.de.md`, the link to the `/de/community/sigla.html` page is simply given by `[link](/community/sigla.html)`, and the `/de` prefix will be added automatically be the site generator.
 
-If for some reason there is a need to have a link **not** translated, the a ' ' should be added before it with `[link]( /community/sigla.html)`
+If there is a need, for some reasons, to have a link **not** translated, then a space `' '` should be added before the link value: `[link]( /community/sigla.html)`
