@@ -24,16 +24,16 @@
 
 ![image](https://user-images.githubusercontent.com/689412/101370024-413bd200-38a9-11eb-9db1-0e7d25a6a9be.png)
 
-2. Enter the file of the news file, all lower case and with no spaces and no quotes, and with a .md extension
+2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all lower case and with no spaces and no quotes, and with a .md extension (e.g. `2020-12-07-launch-of-the-new-rism-website`)
 
-*Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2020-12/news-file-name.md` as new file name*
+*Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2020-12/2020-12-07-news-file-name.md` as new file name*
 
 3. Add the front matter following this example:
 ```markdown
 ---
 layout: post
 title: "Launch of the new RISM Website"
-date: 2020-12-08
+date: 2020-12-07
 lang: en
 post: true
 category: new_at_rism
@@ -42,7 +42,26 @@ email: laurent.pugin@rism-ch.org
 author: 'Laurent Pugin'
 ---
 ```
-*Remark: make sure there are no conflicting quotes in the title and the the category is the one you want to choose!
+*Remark: make sure there are no conflicting quotes in the title and the the category is the one you want to choose!*
+
+4. Add the news text in Markdown after the front matter. Note that the image given in the front matter (once added) will be displayed at the beginning of the news.
+
+5. Commit the file to a new branch as in the previous example, but do not open the pull request as this stage.
+
+6. Go back to the repository home page and select the new branch you just created
+
+![image](https://user-images.githubusercontent.com/689412/101371928-9bd62d80-38ab-11eb-867e-fe6239fd3041.png)
+
+7. Go to ./images/news/2020-12/ and click "New file / Upload files"
+
+![image](https://user-images.githubusercontent.com/689412/101372372-1d2dc000-38ac-11eb-9bb5-f0a498cbbfd9.png)
+
+8. Upload the image file we referring to from the front matter "website.png"
+
+9. At the bottom of the page, fill a comment that explain the step and, if necessary, provide a more elaborate description of the change. Select the "Commit directly to the [your-current-branch] branch" option and click "Commit changes"
+
+![image](https://user-images.githubusercontent.com/689412/101372599-5cf4a780-38ac-11eb-8fa5-5b0b90fe0603.png)
+
 
 
 
