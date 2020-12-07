@@ -14,9 +14,11 @@ Editing the content of the website is expected to happen in a separate branch, w
 
 ### Editing in GitHub vs Locally
 
-For small modifications (e.g., correcting the content of a page, or adding a simple news), it is possible to perform the modifications directly from GitHub. This only require to have a user account and to be logged-in. See [here](https://docs.github.com/en/free-pro-team@latest/github/managing-files-in-a-repository/editing-files-in-your-repository) for a general introduction about it.
+For small modifications (e.g., correcting the content of a page, or adding a simple news), it is possible to perform the modifications directly from GitHub. This only require to have a user account and to be logged-in. See [here](https://docs.github.com/en/free-pro-team@latest/github/managing-files-in-a-repository/editing-files-in-your-repository) for a general introduction about it. 
 
-It is helpful to make the distinction between a modification task (e.g. adding a news) vs the modifications steps. Typically, a task will consists of different steps (e.g., adding the news text in English, adding the image, adding the news text in German). In GitHub, each step will be one commit to your branch. Eventually, all the commits are grouped within one single pull request.
+It is helpful to make the distinction between a modification task (e.g. adding a news) vs the modifications steps. Typically, a task will consists of different steps (e.g., adding the news text in English, adding the image, adding the news text in German). In GitHub, each step will be one commit to your branch. Eventually, all the commits are grouped within one single pull request. 
+
+For more complex modifications, it is recommended to clone the repository and to make the modifications locally before pushing them back to GitHub. With this setup, it is possible to group step together into one commit. File manipulation (copying, renaming, or moving files) is much easier.
 
 ### Switching Branches on GitHub 
 
