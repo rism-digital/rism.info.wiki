@@ -4,3 +4,4 @@
   * [[Translations|Introduction#translations]]
 * [[Workflow]]
 * [[Example tasks]]
+  * [[Modify the Text of a Page|Example-tasks#modify-the-text-of-a-page]]
