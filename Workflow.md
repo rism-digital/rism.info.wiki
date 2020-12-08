@@ -20,7 +20,7 @@ It is helpful to make the distinction between a modification task (e.g. adding a
 
 For more complex modifications, it is recommended to clone the repository and to make the modifications locally before pushing them back to GitHub. With this setup, it is possible to group steps together into one commit. File manipulation (copying, renaming, or moving files) is much easier.
 
-Do not merge if a pull request say "All checks have failed." 
+Do not merge if a pull request says "All checks have failed." 
 
 ### Switching Branches on GitHub 
 
