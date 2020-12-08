@@ -1,10 +1,12 @@
 ## Structure
 
-The content of the website is entirely stored in this GitHub repository. This includes a complete history of all the changes.
+The content of the website is entirely stored in this GitHub repository. This includes all source files, image files, and a complete history of all the changes.
 
 ### Pages
 
-Pages of the website are stored directly in the repository at the root level (e.g. `home.en.md`, or `community.en.md`) or in sub-directories (e.g., `community/muscat.en.md`). Most pages are in Markdown, with a `.md` extension. See [syntax](#syntax) below for more information about it.
+Pages of the website are stored directly in the repository at the root level (e.g. [`home.en.md`](../tree/home.en.md`), or [`community.en.md`](../tree/community.en.md)) or in sub-directories (e.g., [`community/muscat.en.md`](../tree/community.muscat.en.md)). There is one page in the root level for each section of the website, and for sections that have additional sub-pages, one directory per section. Same applies for sub-sections
+
+Most pages are in Markdown, with a `.md` extension. See [syntax](#syntax) below for more information about it.
 
 Usually, there is one file per language (e.g., `home.en.md` for the English version, and `home.de.md` for the German one). See [translations](#translations) below for more information about it.
 
