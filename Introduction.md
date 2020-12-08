@@ -82,7 +82,7 @@ The website is multi-lingual. The default language in English, with German and F
 
 For example, the pages `publications.en.md` and `publications.de.md` are accessible under [(https://www.rism.info/publications.html](https://stage.rism.info/publications.html) for the first one (English) and under [(https://www.rism.info/de/publications.html](https://stage.rism.info/de/publications.html) for the second (German).
 
-If a translation is not available, the English is used as fallback. For example, the page [(https://www.rism.info/fr/publications.html](https://stage.rism.info/fr/publications.html) shows the English version because no `publications.fr.md` page exsits. However, the user will remain in the French part of the website when he will navigate further. (Other parts of the page, such as the links or the sidebar will be translated if the translation exists.)
+If a translation is not available, the English is used as fallback. For example, the page [(https://www.rism.info/fr/publications.html](https://stage.rism.info/fr/publications.html) shows the English version because no `publications.fr.md` page exsits. However, users will remain in the French part of the website when they navigate further. (Other parts of the page, such as the links or the sidebar will be translated if the translation exists.)
 
 ### Links
 
