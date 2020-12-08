@@ -8,7 +8,7 @@
 
 3. Modify the text
 
-4. At the bottom of the page, fill a comment that explain the step and, if necessary, provide a more elaborate description of the change. Select the "Create a new branch for the commit" option and give an appropriate branch name.
+4. At the bottom of the page, fill a comment that explains the step and, if necessary, provide a detailed description of the change. Select the "Create a new branch for the commit" option and give an appropriate branch name.
 
 ![image](https://user-images.githubusercontent.com/689412/101368082-05a00880-38a7-11eb-9cda-f6ae69452fa2.png)
 
@@ -24,7 +24,7 @@
 
 ![image](https://user-images.githubusercontent.com/689412/101370024-413bd200-38a9-11eb-9db1-0e7d25a6a9be.png)
 
-2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all lower case and with no spaces and no quotes, and with a .md extension (e.g. `2020-12-07-launch-of-the-new-rism-website`)
+2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all in lowercase and with no spaces and no quotes, and with a `.md` extension (e.g. `2020-12-07-launch-of-the-new-rism-website.md`)
 
 *Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2020-12/2020-12-07-news-file-name.md` as new file name*
 
@@ -42,7 +42,7 @@ email: laurent.pugin@rism-ch.org
 author: 'Laurent Pugin'
 ---
 ```
-*Remark: make sure there are no conflicting quotes in the title and the the category is the one you want to choose!*
+*Remark: make sure there are no conflicting quotes in the title, the date matches the one in the file names, and the category is the one you want to choose.*
 
 4. Add the news text in Markdown after the front matter. Note that the image given in the front matter (once added) will be displayed at the beginning of the news.
 
