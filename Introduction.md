@@ -71,9 +71,9 @@ which will yield the following layout:
 
 #### Blank links
 
-In some cases, it is desirable to open links in a new window. For this we need to append `{:target="_blank"}` to the Markdown link. This means:
+In some cases, it is desirable to open links in a new window. For this we need to append `{:blank}` to the Markdown link. This means:
 ```markdown
-This [link](http://example.com){:target="_blank"} will open in a new window.
+This [link](http://example.com){:blank} will open in a new window.
 ```
 
 ## Translations
