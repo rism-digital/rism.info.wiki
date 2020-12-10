@@ -65,6 +65,8 @@ In addition to Markdown, we use a couple of additional templates. One of them is
 
 The Editorial Center (Zentralredaktion) is the contact point for participants [...]
 ```
+{% include image file="/resources-old-website/workgroups-images/csm_Cover_Catalogue_garcia_bernalt_ccca1080ad.jpg" pos="left" %}
+
 which will yield the following layout:
 
 ![image](https://user-images.githubusercontent.com/689412/101348843-a03f1e00-388c-11eb-9cd7-e88e4b2ff2a9.png)
