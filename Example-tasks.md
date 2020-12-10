@@ -18,7 +18,11 @@
 
 ![image](https://user-images.githubusercontent.com/689412/101368573-9840a780-38a7-11eb-8ace-a43781c57324.png)
 
-## Adding a News
+
+## Changing a URL
+Rename the file. Make sure all translation files have exactly the same file name, otherwise the news will be duplicated. Note whether you need the date at the beginning of the file name. 
+
+## Adding a news post
 
 1. In the repository, go to the current month directory in `_posts/en/` and click the "Add file / Create new file" button
 
