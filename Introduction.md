@@ -102,5 +102,5 @@ Links referring to other pages in the website are translated automatically and n
 
 If there is a need to have a link **not** translated, then a space `' '` should be added before the link value: `[link]( /community/sigla.html)`
 
-###Searching
+### Searching
 `https://github.com/rism-digital/rism.info/search?q=%22central+office%22&type=code`
