@@ -91,6 +91,12 @@ For example, the pages `publications.en.md` and `publications.de.md` are accessi
 If a translation is not available, the English is used as fallback. For example, the page [(https://www.rism.info/fr/publications.html](https://stage.rism.info/fr/publications.html) shows the English version because no `publications.fr.md` page exsits. However, users will remain in the French part of the website when they navigate further. (Other parts of the page, such as the links or the sidebar will be translated if the translation exists.)
 
 ### Links
+To link to an external website: 
+[List of RISM Austria sigla](https://www.iaml.at/rism/rism-sigel/){:blank}
+
+To link to an internal website:
+See also [the website of this project](/international/working-groups/austria/wilhering/home.html){:blank}
+"https://www.rism.info" will never be in an internal link (the part in parentheses).
 
 Links referring to other pages in the website are translated automatically and no language prefix should be inserted. For example, in `publications.de.md`, the link to the `/de/community/sigla.html` page is simply given by `[link](/community/sigla.html)`, and the `/de` prefix will be added automatically by the site generator.
 
