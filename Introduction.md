@@ -101,3 +101,6 @@ To link to an internal page:\
 Links referring to other pages in the website are translated automatically and no language prefix should be inserted. For example, in `publications.de.md`, the link to the `/de/community/sigla.html` page is simply given by `[link](/community/sigla.html)`, and the `/de` prefix will be added automatically by the site generator.
 
 If there is a need to have a link **not** translated, then a space `' '` should be added before the link value: `[link]( /community/sigla.html)`
+
+###Searching
+`https://github.com/rism-digital/rism.info/search?q=%22central+office%22&type=code`
