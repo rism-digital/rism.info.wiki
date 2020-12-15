@@ -46,7 +46,7 @@ email: laurent.pugin@rism-ch.org
 author: 'Laurent Pugin'
 ---
 ```
-*Remark: make sure there are no conflicting quotes in the title, the date matches the one in the file names, and the category is the one you want to choose.*
+*Remark: make sure there are no conflicting quotes in the title, the date matches the one in the file names, and the category is the one you want to choose.*\
 Categories are:
 * electronic_resources
 * events
@@ -81,7 +81,7 @@ Images need to be scaled to 240 width max or 180 height max.
 ![image](https://user-images.githubusercontent.com/689412/101372599-5cf4a780-38ac-11eb-8fa5-5b0b90fe0603.png)
 
 ## Search for something
-https://github.com/rism-digital/rism.info/search?q=%22no+title%22&type=code
+``https://github.com/rism-digital/rism.info/search?q=%22no+title%22&type=code
 
 
 
