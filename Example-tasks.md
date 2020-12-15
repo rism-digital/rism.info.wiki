@@ -74,6 +74,7 @@ Categories are:
 ![image](https://user-images.githubusercontent.com/689412/101372372-1d2dc000-38ac-11eb-9bb5-f0a498cbbfd9.png)
 
 8. Upload the image file we referring to from the front matter "website.png"
+Images need to be scaled to 240 width max or 180 height max.
 
 9. At the bottom of the page, fill a comment that explain the step and, if necessary, provide a more elaborate description of the change. Select the "Commit directly to the [your-current-branch] branch" option and click "Commit changes"
 
