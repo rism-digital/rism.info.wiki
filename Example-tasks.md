@@ -47,6 +47,19 @@ author: 'Laurent Pugin'
 ---
 ```
 *Remark: make sure there are no conflicting quotes in the title, the date matches the one in the file names, and the category is the one you want to choose.*
+Categories are:
+* electronic_resources
+* events
+* in_memoriam
+* in_the_news
+* library_collections
+* musical_anniversaries
+* new_at_rism
+* new_publications
+* rediscovered
+* rism_a_z
+* rism_digital_center
+* rism_online_catalog
 
 4. Add the news text in Markdown after the front matter. Note that the image given in the front matter (once added) will be displayed at the beginning of the news.
 
