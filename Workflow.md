@@ -34,15 +34,15 @@ If you have not created a branch for your modification task (e.g., you are start
 
 ### Publish to the public website
 
-In order to publish the current state of the `staging` branch, it needs to be merge into `master`. From the home of the repository, go to the 'pull-requests' page:
+In order to publish the current state of the `staging` branch, it needs to be merged into `master`. From the home of the repository, go to the 'pull-requests' page:
 
 ![image](https://user-images.githubusercontent.com/689412/102371423-77223a00-3fbe-11eb-8dae-7b60b88da29c.png)
 
-There, create a "New pull request" button. Then make sure you select the `master` branch (left) as the one you want to merge to, from `staging` (right, which should be selected by default):
+There, click the "New pull request" button. When you create the PR, make sure you select the `master` branch (left) as the one you want to merge to, from `staging` (right, which should be selected by default):
 
 ![image](https://user-images.githubusercontent.com/689412/102371735-cc5e4b80-3fbe-11eb-8356-79bd8e3714b0.png)
 
-Then create the pull request and wait for the tests to be verified. Once checks passed, you can merge the pull request, which will trigger an update of the public website. 
+Then create the pull request and wait for the tests to be verified. Once all checks have passed, you can merge the pull request, which will trigger an update of the public website. 
 
 **Do not delete the `staging` branch once you have merged.**
 
