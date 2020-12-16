@@ -74,7 +74,9 @@ Additional example:
 ```
 {% include image file="/resources-old-website/workgroups-images/csm_Cover_Catalogue_garcia_bernalt_ccca1080ad.jpg" pos="left" %}
 ```
+```
 ![text](/path/to/the/images.png)
+```
 #### Blank links
 
 In some cases, it is desirable to open links in a new window. For this we need to append `{:blank}` to the Markdown link. This means:
