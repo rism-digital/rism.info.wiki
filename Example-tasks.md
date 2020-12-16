@@ -32,7 +32,7 @@ Rename the file. Make sure all translation files have exactly the same file name
 
 *Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2020-12/2020-12-07-news-file-name.md` as new file name*
 
-3. Add the front matter following this example:
+3. Add the front matter following this example (including the blank line after the ---):
 ```markdown
 ---
 layout: post
@@ -45,6 +45,7 @@ image: "/images/news/2020-12/website.png"
 email: laurent.pugin@rism-ch.org
 author: 'Laurent Pugin'
 ---
+
 ```
 *Remark: make sure there are no conflicting quotes in the title, the date matches the one in the file names, and the category is the one you want to choose.*\
 Categories are:
