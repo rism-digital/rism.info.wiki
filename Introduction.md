@@ -109,3 +109,9 @@ Anchors
 
 ### Searching
 `https://github.com/rism-digital/rism.info/search?q=%22central+office%22&type=code`
+
+### URL redirects
+Open new ticket, assign AH
+Leave off the "http://www.rism.info" and "https://rism.info" bits; ideally the format would be old_url new_url:
+
+/en/home/newsdetails/article/64/listen-to-the-worlds-oldest-piano.html /rediscovered/2014/05/28/listen-to-the-worlds-oldest-piano.html
