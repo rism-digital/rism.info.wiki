@@ -104,6 +104,9 @@ Links referring to other pages in the website are translated automatically and n
 
 If there is a need to have a link **not** translated, then a space `' '` should be added before the link value: `[link]( /community/sigla.html)`
 
+Emails
+[Name Name](mailto:name.name@rism.info){:blank}
+
 Anchors
 `https://rism.info/publications.html#series-b-bibliographies-organized-by-topic`
 
