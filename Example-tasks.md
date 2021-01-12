@@ -55,13 +55,13 @@ author: ''
 *Remark: make sure there are no conflicting quotes in the title, the date matches the one in the file names, and the category is the one you want to choose.*\
 Categories are:
 * electronic_resources
-* events
+* events : one-time events, specific events, holidays
 * in_memoriam
-* in_the_news
+* in_the_news : external announcements, X of the Year, Capital of Culture, current happenings/releases/projects
 * library_collections
-* musical_anniversaries
-* new_at_rism
-* new_publications
+* musical_anniversaries : X years ago, birthdays, anniversaries of death
+* new_at_rism : spotlights on sources in RISM? 
+* new_publications : books, articles, CDs, new to us, also RISM publications (annual reports, brochure)
 * rediscovered
 * rism_a_z
 * rism_digital_center
