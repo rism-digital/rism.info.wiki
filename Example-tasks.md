@@ -47,6 +47,8 @@ email: laurent.pugin@rism-ch.org
 author: 'Laurent Pugin'
 ---
 
+First line of text.
+
 ```
 If no contact information:\
 email: '' [those are two apostrophes] \
