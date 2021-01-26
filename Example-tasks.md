@@ -38,7 +38,7 @@ _For the first post of the month, create a new file within `./en` and then start
 ---
 layout: post
 title: "Launch of the new RISM Website"
-date: 2021-01-11
+date: 2021-02-11
 lang: en
 post: true
 category: new_at_rism
