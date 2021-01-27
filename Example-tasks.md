@@ -59,7 +59,7 @@ Note on quotations marks:
 ```
 "title with 'quotes' in it"
 'title with "quotes" in it'
-"title with \"quotes\" it it"
+"title with \"quotes\" in it"
 ```
 
 Categories are:
