@@ -55,6 +55,11 @@ email: '' [those are two apostrophes] \
 author: ''
 
 *Remark: make sure there are no conflicting quotes in the title, the date matches the one in the file names, and the category is the one you want to choose.*\
+Note on quotations marks:\
+"title with 'quotes' in it"
+'title with "quotes" in it'
+"title with \"quotes\" it it"
+
 Categories are:
 * electronic_resources
 * events : one-time events, specific events, holidays
