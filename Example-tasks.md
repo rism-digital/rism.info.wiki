@@ -42,7 +42,7 @@ date: 2021-02-11
 lang: en
 post: true
 category: new_at_rism
-image: "/images/news/2020-12/website.png"
+image: "/images/news/2021-02/website.png"
 email: laurent.pugin@rism-ch.org
 author: 'Laurent Pugin'
 ---
