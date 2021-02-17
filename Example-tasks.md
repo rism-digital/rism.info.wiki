@@ -29,7 +29,7 @@ _For the first post of the month, create a new file within `./en` and then start
 
 ![image](https://user-images.githubusercontent.com/689412/101370024-413bd200-38a9-11eb-9db1-0e7d25a6a9be.png)
 
-2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all in lowercase and with no spaces and no quotes, and with a `.md` extension (e.g. `2020-12-07-launch-of-the-new-rism-website.md`)
+2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all in lowercase and with no spaces and no quotes, and with a `.md` extension (e.g. `2020-02-07-launch-of-the-new-rism-website.md`)
 
 *Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2020-12/2020-12-07-news-file-name.md` as new file name*
 
