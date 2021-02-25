@@ -25,11 +25,11 @@ Rename the file. Make sure all translation files have exactly the same file name
 ## Adding a news post
 
 1. In the repository, go to the current month directory in `_posts/en/` and click the "Add file / Create new file" button
-_For the first post of the month, create a new file within `./en` and then start the file name with `2021-01/` and the folder will be created._
+_For the first post of the month, create a new file within `./en` and then start the file name with `2021-03/` and the folder will be created._
 
 ![image](https://user-images.githubusercontent.com/689412/101370024-413bd200-38a9-11eb-9db1-0e7d25a6a9be.png)
 
-2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all in lowercase and with no spaces and no quotes, and with a `.md` extension (e.g. `2021-02-07-launch-of-the-new-rism-website.md`)
+2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all in lowercase and with no spaces and no quotes, and with a `.md` extension (e.g. `2021-03-07-launch-of-the-new-rism-website.md`)
 
 *Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2020-12/2020-12-07-news-file-name.md` as new file name*
 
@@ -38,11 +38,11 @@ _For the first post of the month, create a new file within `./en` and then start
 ---
 layout: post
 title: "Launch of the new RISM Website"
-date: 2021-02-11
+date: 2021-03-11
 lang: en
 post: true
 category: new_at_rism
-image: "/images/news/2021-02/website.png"
+image: "/images/news/2021-03/website.png"
 email: laurent.pugin@rism-ch.org
 author: 'Laurent Pugin'
 ---
