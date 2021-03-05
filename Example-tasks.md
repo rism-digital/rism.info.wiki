@@ -64,7 +64,7 @@ Note on quotation marks:
 
 Categories are:
 * electronic_resources
-* events : one-time events, specific events, holidays
+* events : one-time events, specific events, holidays, conferences
 * in_memoriam
 * in_the_news : external announcements, X of the Year, Capital of Culture, current happenings/releases/projects
 * library_collections
