@@ -69,7 +69,7 @@ Categories are:
 * in_the_news : external announcements, X of the Year, Capital of Culture, current happenings/releases/projects
 * library_collections
 * musical_anniversaries : X years ago, birthdays, anniversaries of death
-* new_at_rism : spotlights on sources in RISM? 
+* new_at_rism : internship reports, spotlights on sources in RISM? 
 * new_publications : books, articles, CDs, new to us, also RISM publications (annual reports, brochure)
 * rediscovered
 * rism_a_z
