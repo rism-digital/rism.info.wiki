@@ -83,6 +83,8 @@ In some cases, it is desirable to open links in a new window. For this we need t
 ```markdown
 This [link](http://example.com){:blank} will open in a new window.
 ```
+#### Comments
+<!-- This is commented out. -->
 
 ## Translations
 
