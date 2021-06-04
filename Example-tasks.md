@@ -43,8 +43,8 @@ lang: en
 post: true
 category: new_at_rism
 image: "/images/news/2021-06/website.png"
-email: laurent.pugin@rism-ch.org
-author: 'Laurent Pugin'
+email: 'contact@rism.info'
+author: 'Name Name'
 ---
 
 First line of text.
