@@ -40,6 +40,14 @@ The [`_includes/sidepanels`](../tree/staging/_includes/sidepanels) directory con
 
 Most of the content of the website is in Markdown. Checkout the [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a good introduction to the syntax.
 
+Tables:  
+```
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
+```
+
 ### Jekyll
 
 The site generator is [Jekyll](https://jekyllrb.com/), which compiles the content of this repository into the website. Files to be processed by Jekyll include a front matter delimited with `---`. It typically looks like:
