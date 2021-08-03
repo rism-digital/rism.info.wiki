@@ -103,4 +103,7 @@ Images need to be scaled to 240 width max or 180 height max.
 ``https://github.com/rism-digital/rism.info/search?q=%22search+phrase%22&type=code``
 
 
-
+## Multiple images in news posts
+Examples: 
+https://rism.info/new_publications/2020/12/07/joseph-bolognes-lamant-anonyme.html  has two images at top
+https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.html has images embedded throughout
