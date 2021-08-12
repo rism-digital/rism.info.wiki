@@ -48,9 +48,10 @@ Tables:
 | Paragraph   | Text        |
 ```
 
-Bulleted lists sometimes work better with bullets and not asterisks:
+Bulleted lists sometimes work better with bullets and not asterisks:  
+```
 • 
-
+```
 
 ### Jekyll
 
