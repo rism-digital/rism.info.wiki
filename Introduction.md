@@ -48,6 +48,10 @@ Tables:
 | Paragraph   | Text        |
 ```
 
+Bulleted lists sometimes work better with bullets and not asterisks:
+• 
+
+
 ### Jekyll
 
 The site generator is [Jekyll](https://jekyllrb.com/), which compiles the content of this repository into the website. Files to be processed by Jekyll include a front matter delimited with `---`. It typically looks like:
