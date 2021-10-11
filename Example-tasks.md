@@ -93,7 +93,7 @@ Images need to be scaled to 240 width max or 180 height max.
 
 9. Additional images can be embedded in the text. Example: https://rism.info/rediscovered/2021/03/15/proofs-orlando-di-lasso-magnum-opus-musicum.html  
 
-´´´{% include image file="/images/news/2021-03/proofs-orlando-di-lasso-magnum-opus-musicum1.jpg" %}´´´
+```{% include image file="/images/news/2021-03/proofs-orlando-di-lasso-magnum-opus-musicum1.jpg" %}```
 
 10. At the bottom of the page, fill a comment that explain the step and, if necessary, provide a more elaborate description of the change. Select the "Commit directly to the [your-current-branch] branch" option and click "Commit changes"
 
