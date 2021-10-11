@@ -6,4 +6,4 @@
 * [[Example tasks]]
   * [[Modifying the text of a page|Example-tasks#modifying-the-text-of-a-page]]
   * [[Editing a URL|Example-tasks#changing-a-URL]]
-  * [[Adding a news post|Example-tasks#adding-a-news]]
+  * [[Adding a news post|Example-tasks#adding-a-news-post]]
