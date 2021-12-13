@@ -31,7 +31,7 @@ _For the first post of the month, create a new file within `./en` and then start
 
 2. Enter the file of the news file, starting with the date (YYYY-MM-DD) and all in lowercase and with no spaces and no quotes, and with a `.md` extension (e.g. `2021-12-07-launch-of-the-new-rism-website.md`)
 
-*Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2020-12/2020-12-07-news-file-name.md` as new file name*
+*Remark : if the month directory does not exist yet, simply go one level up to `_posts/en` and give `2021-12/2020-12-07-news-file-name.md` as new file name*
 
 3. Add the front matter following this example (including the blank line after the ---):
 ```markdown
