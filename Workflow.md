@@ -10,7 +10,7 @@ Once the content of the `staging` branch is ready to be published, the branch is
 
 Editing the content of the website is expected to happen in a separate branch, which will gather the different editing steps a user is making for a modification. Once this is completed, a pull request can be made for this separate branch to be *merged* into the `staging` branch:
 
-![image](https://user-images.githubusercontent.com/689412/101354041-cc5e9d00-3894-11eb-9e56-b8fffbb4130f.png)
+![image](https://user-images.githubusercontent.com/689412/150134311-d374ea07-5ac5-4a92-8ae3-ef172453da2e.png)
 
 ### Editing in GitHub vs Locally
 
