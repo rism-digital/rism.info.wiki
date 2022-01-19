@@ -40,7 +40,7 @@ In order to publish the current state of the `staging` branch, it needs to be me
 
 There, click the "New pull request" button. When you create the PR, make sure you select the `main` branch (left) as the one you want to merge to, from `staging` (right, which should be selected by default):
 
-![image](https://user-images.githubusercontent.com/689412/102371735-cc5e4b80-3fbe-11eb-8356-79bd8e3714b0.png)
+![image](https://user-images.githubusercontent.com/689412/150134704-ae5fd53f-0abd-4ae5-85bc-b6de1db2eb59.png)
 
 Then create the pull request and wait for the tests to be verified. Once all checks have passed, you can merge the pull request, which will trigger an update of the public website. 
 
