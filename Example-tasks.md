@@ -106,6 +106,12 @@ Images need to be scaled to 240 width max or 180 height max.
 
 
 ## Multiple images in news posts
-Examples: 
-https://rism.info/new_publications/2020/12/07/joseph-bolognes-lamant-anonyme.html  has two images at top
-https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.html has images embedded throughout
+Simple image with caption:
+```
+{% include image file="/images/news/2022-01/henle-blog-rahmer-2 erstausgabe-website.jpg" %}  
+_Kistner first edition, 1838, mm. 118 to the end of the first movement._  
+```
+Examples:  
+https://rism.info/new_publications/2020/12/07/joseph-bolognes-lamant-anonyme.html  has two images at top  
+https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.html has images embedded throughout  
+
