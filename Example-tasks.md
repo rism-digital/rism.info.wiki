@@ -115,3 +115,10 @@ Examples:
 https://rism.info/new_publications/2020/12/07/joseph-bolognes-lamant-anonyme.html  has two images at top  
 https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.html has images embedded throughout  
 
+## Embedding Google spreadsheets
+This can be added to the embed link:
+`" width="700" height="1000"`
+For example:
+`<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSJqw70UQolTO4WISo2Eqjh14BlGxtSyPf3mLBB5Jk6_leKwmRxxRMEeiQnMyFhmFK_SCS1SZsPC_AD/pubhtml?widget=true&headers=false" width="700" height="1000"></iframe>`
+as seen on https://rism.info/musical_anniversaries/2022/01/10/musician-anniversaries-2022.html
+
