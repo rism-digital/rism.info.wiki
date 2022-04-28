@@ -116,7 +116,7 @@ https://rism.info/new_publications/2020/12/07/joseph-bolognes-lamant-anonyme.htm
 https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.html has images embedded throughout  
 
 Dimensions for embedded images:  
-
+675 height is this one: https://rism.info/library_collections/2022/03/15/beethoven-at-the-british-library-online-resources.html#musical-sources-with-beethovens-annotations-and-corrections 
 ## Embedding Google spreadsheets
 This can be added to the embed link:  
 `" width="700" height="1000"`  
