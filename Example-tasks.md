@@ -115,6 +115,8 @@ Examples:
 https://rism.info/new_publications/2020/12/07/joseph-bolognes-lamant-anonyme.html  has two images at top  
 https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.html has images embedded throughout  
 
+Dimensions for embedded images:  
+
 ## Embedding Google spreadsheets
 This can be added to the embed link:  
 `" width="700" height="1000"`  
