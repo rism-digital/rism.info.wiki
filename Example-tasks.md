@@ -72,7 +72,7 @@ Categories are:
 * new_at_rism : internship reports, spotlights on sources in RISM? 
 * new_publications : books, articles, CDs, new to us, also RISM publications (annual reports, brochure)
 * rediscovered
-* rism_a_z
+* rism_a_z : posts part of the series "RISM A to Z"
 * rism_digital_center
 * rism_online_catalog
 
