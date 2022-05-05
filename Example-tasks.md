@@ -106,7 +106,7 @@ Images need to be scaled to 240 width max or 180 height max.
 
 
 ## Multiple images in news posts
-Simple image with caption:
+### Simple image with caption:
 ```
 {% include image file="/images/news/2022-01/henle-blog-rahmer-2 erstausgabe-website.jpg" %}  
 _Kistner first edition, 1838, mm. 118 to the end of the first movement._  
@@ -115,8 +115,11 @@ Examples:
 https://rism.info/new_publications/2020/12/07/joseph-bolognes-lamant-anonyme.html  has two images at top  
 https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.html has images embedded throughout  
 
-Dimensions for embedded images:  
-675 height is this one: https://rism.info/library_collections/2022/03/15/beethoven-at-the-british-library-online-resources.html#musical-sources-with-beethovens-annotations-and-corrections 
+### Dimensions for embedded images:  
+675 height is this one: https://rism.info/library_collections/2022/03/15/beethoven-at-the-british-library-online-resources.html#musical-sources-with-beethovens-annotations-and-corrections  
+
+On this post https://rism.info/library_collections/2022/05/05/rism-at-the-university-of-illinois-at-urbana-champaign.html , the flow chart had dimensions of 1430 wide x 805 tall. It seemed to adjust automatically to the page.
+
 ## Embedding Google spreadsheets
 This can be added to the embed link:  
 `" width="700" height="1000"`  
