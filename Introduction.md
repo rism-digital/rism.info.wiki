@@ -53,6 +53,12 @@ Bulleted lists sometimes work better with bullets and not asterisks:
 • 
 ```
 
+Making something highlighted on the front page:
+<article class="notification is-warning is-light">
+    <p class="has-text-weight-semibold">Temporary Closure</p>
+    <p>As a precautionary measure due to the novel coronavirus, the RISM Editorial Central in Frankfurt is closed. <a href="/new_at_rism/2020/03/18/rism-central-office-temporarily-closed.html">Details here</a></p>
+</article>
+
 ### Jekyll
 
 The site generator is [Jekyll](https://jekyllrb.com/), which compiles the content of this repository into the website. Files to be processed by Jekyll include a front matter delimited with `---`. It typically looks like:
