@@ -4,7 +4,7 @@ The management of the website makes use of Git branches - see [here](https://doc
 
 The default branch is `staging`, which is the branch were all the editing task are gathered before their publications. The website for the `staging` branch is built every time a change is made to the content in that branch and published under `https://stage.rism.info`. Updating the website takes a couple of minutes and the process can be followed under the [Actions](https://github.com/rism-digital/rism.info/actions) of the repository. Since the staging site is meant to be accessible only for review, its access is password protected.
 
-Once the content of the `staging` branch is ready to be published, the branch is *merged* into  the `main` branch. The `main` branch holds to content of the official website published under `https://www.rism.info`. When a merge of `staging` into `main` occurs, the official website is updated.
+Once the content of the `staging` branch is ready to be published, the branch is *merged* into  the `main` branch. The `main` branch holds the content of the official website published under `https://www.rism.info`. When a merge of `staging` into `main` occurs, the official website is updated.
 
 ### Editing and Pull Requests
 
