@@ -12,7 +12,7 @@ There is one file per language (e.g., `home.en.md` for the English version, and 
 
 ### News
 
-All the news are stored in the [`_posts`](../tree/staging/_posts) directory. The news are organized by language (`en`, `de`, `fr`) and grouped by year-month (`2020-12`). Each news is one Markdown file. See [[News]] from more details about the organization of the News.
+All the news are stored in the [`_posts`](../tree/staging/_posts) directory. The news are organized by language (`en`, `de`, `fr`) and grouped by year-month (`2020-12`). Each news is one Markdown file. See [[News]] for more details about the organization of the News.
 
 ### Resources
 
