@@ -61,6 +61,10 @@ Making something highlighted on the front page, right, under the side menu: _inc
 </article>
 ```
 
+Linking to a file  
+```Here are the [Slides](/resources-old-website/community-content/events/2018_IAML_Leipzig/Ward_Workshop_slides_Leipzig_version.pdf)```  
+New files go in different folders.
+
 ### Jekyll
 
 The site generator is [Jekyll](https://jekyllrb.com/), which compiles the content of this repository into the website. Files to be processed by Jekyll include a front matter delimited with `---`. It typically looks like:
