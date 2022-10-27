@@ -89,7 +89,7 @@ Categories are:
 ![image](https://user-images.githubusercontent.com/689412/101372372-1d2dc000-38ac-11eb-9bb5-f0a498cbbfd9.png)
 
 8. Upload the image file we referring to from the front matter "website.png"
-Images need to be scaled to 240 width max or 180 height max.
+Images need to be scaled to 240 width max or 180 height max. (Note: images 1000 px wide max seem to scale automatically and then display at an ok size on the post's page??)  
 
 9. Additional images can be embedded in the text. Example: https://rism.info/rediscovered/2021/03/15/proofs-orlando-di-lasso-magnum-opus-musicum.html  
 
