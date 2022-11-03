@@ -25,7 +25,7 @@ Rename the file. Make sure all translation files have exactly the same file name
 ## Adding a news post
 
 1. In the repository, go to the current month directory in `_posts/en/` and click the "Add file / Create new file" button
-_For the first post of the month, create a new file within `./en` and then start the file name with `2022-10/` and the folder will be created._
+_For the first post of the month, create a new file within `./en` and then start the file name with `2022-11/` and the folder will be created._
 
 ![image](https://user-images.githubusercontent.com/689412/101370024-413bd200-38a9-11eb-9db1-0e7d25a6a9be.png)
 
@@ -38,7 +38,7 @@ _For the first post of the month, create a new file within `./en` and then start
 ---
 layout: post
 title: "Launch of the new RISM Website"
-date: 2022-10-XX
+date: 2022-11-XX
 lang: en
 post: true
 category: new_at_rism
