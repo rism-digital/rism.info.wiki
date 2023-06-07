@@ -104,6 +104,8 @@ Images need to be scaled to 240 width max or 180 height max. (Note: images 1000 
 ## Search for something
 ``https://github.com/rism-digital/rism.info/search?q=%22search+phrase%22&type=code``
 
+## Contact email  
+`[contact@rism.info](mailto:contact@rism.info)`
 
 ## Multiple images in news posts
 ### Simple image with caption:
