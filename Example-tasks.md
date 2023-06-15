@@ -129,3 +129,6 @@ For example:
 ```<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSJqw70UQolTO4WISo2Eqjh14BlGxtSyPf3mLBB5Jk6_leKwmRxxRMEeiQnMyFhmFK_SCS1SZsPC_AD/pubhtml?widget=true&headers=false" width="700" height="1000"></iframe>```  
 as seen on https://rism.info/musical_anniversaries/2022/01/10/musician-anniversaries-2022.html
 
+## Forcing empty lines for spacing
+`&nbsp;`
+
