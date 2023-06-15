@@ -42,7 +42,7 @@ date: 2023-01-XX
 lang: en
 post: true
 category: new_at_rism
-image: "/images/news/2021-06/website.png"
+image: "/images/news-old-website/csm_Bach_Grigny_Teil_2_14_caf0cc46e1.jpg"
 email: 'contact@rism.info'
 author: 'Name Name'
 ---
