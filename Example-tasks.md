@@ -100,15 +100,15 @@ Images need to be scaled to 240 width max or 180 height max. (Note: images 1000 
 ![image](https://user-images.githubusercontent.com/689412/101372599-5cf4a780-38ac-11eb-8fa5-5b0b90fe0603.png)
 
 
-
-## Search for something
+## Code snippets 
+### Search for something
 ``https://github.com/rism-digital/rism.info/search?q=%22search+phrase%22&type=code``
 
-## Contact email  
+### Contact email  
 `[contact@rism.info](mailto:contact@rism.info)`
 
-## Multiple images in news posts
-### Simple image with caption:
+### Multiple images in news posts
+#### Simple image with caption:
 ```
 {% include image file="/images/news/2022-01/henle-blog-rahmer-2 erstausgabe-website.jpg" %}  
 _Kistner first edition, 1838, mm. 118 to the end of the first movement._  
@@ -122,17 +122,17 @@ https://rism.info/library_collections/2021/07/29/operas-boughton-house-on-rism.h
 
 On this post https://rism.info/library_collections/2022/05/05/rism-at-the-university-of-illinois-at-urbana-champaign.html , the flow chart had dimensions of 1430 wide x 805 tall. It seemed to adjust automatically to the page.
 
-## Embedding Google spreadsheets
+### Embedding Google spreadsheets
 This can be added to the embed link:  
 `" width="700" height="1000"`  
 For example:  
 ```<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSJqw70UQolTO4WISo2Eqjh14BlGxtSyPf3mLBB5Jk6_leKwmRxxRMEeiQnMyFhmFK_SCS1SZsPC_AD/pubhtml?widget=true&headers=false" width="700" height="1000"></iframe>```  
 as seen on https://rism.info/musical_anniversaries/2022/01/10/musician-anniversaries-2022.html
 
-## Forcing empty lines for spacing
+### Forcing empty lines for spacing
 `&nbsp;`
 
-## Upcoming events
+### Upcoming events
 ```
 <article class="notification is-warning is-light">
     <p class="has-text-weight-semibold">Upcoming events</p>
