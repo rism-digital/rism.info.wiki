@@ -100,7 +100,7 @@ Images need to be scaled to 240 width max or 180 height max. (Note: images 1000 
 ![image](https://user-images.githubusercontent.com/689412/101372599-5cf4a780-38ac-11eb-8fa5-5b0b90fe0603.png)
 
 
-## Code snippets 
+## Special formatting
 ### Search for something
 ``https://github.com/rism-digital/rism.info/search?q=%22search+phrase%22&type=code``
 
