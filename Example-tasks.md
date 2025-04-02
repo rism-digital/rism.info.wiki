@@ -133,6 +133,7 @@ as seen on https://rism.info/musical_anniversaries/2022/01/10/musician-anniversa
 `&nbsp;`
 
 ### Upcoming events
+More colors here: https://bulma.io/documentation/elements/notification/  
 ```
 <article class="notification is-warning is-light">
     <p class="has-text-weight-semibold">Upcoming events</p>
