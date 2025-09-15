@@ -132,7 +132,7 @@ For example:
 as seen on https://rism.info/musical_anniversaries/2022/01/10/musician-anniversaries-2022.html
 
 ### Embedding YouTube videos or other media:
-The "Embed" code can be used directly from the host webpage (this is known to work for YouTube videos and Facebook photo albums). The Embed code for YouTube is found by clicking on the "Share" button, then copying the "Embed" code. 
+The "Embed" code can be used directly from the host webpage (this is known to work for YouTube videos and Facebook photo albums). The Embed code for YouTube is found by clicking on the "Share" button, then copying the "Embed" code. For example, for https://youtu.be/0RRhiywl1Mc?feature=shared:
 ```
 <iframe width="560" height="315" src="https://www.youtube.com/embed/0RRhiywl1Mc?si=jXHNlAhAm0pgFXHc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
