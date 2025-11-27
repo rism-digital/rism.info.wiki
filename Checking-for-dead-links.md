@@ -14,9 +14,10 @@ Click on the workflow title "Link Checker" and it will take you to a list of the
 ```
 <!-- https://blah.com no longer online; no archived version available. -->
 ````
+5. Websites can be archived on command, either through the [Save page now](https://web.archive.org/) service on the Internet Archive's website, or through Wayback Machine browser add-ons. 
 
 ## Excluding links from the check
-Links can be muted so that they are ignored while the check runs. Add them to [the script here](https://github.com/rism-digital/rism.info/blob/staging/.github/workflows/link-checker.yml#L32) under `EXCLUDED_KEYWORDS:`. Make sure to periodically revisit the list in case there are changes or updates to the list of exclusions. Here are the current exclusions:
+Links can be muted so that they are ignored while the check runs. Add them to [the script here](https://github.com/rism-digital/rism.info/blob/staging/.github/workflows/link-checker.yml) under `exclude`. Make sure to periodically revisit the list in case there are changes or updates to the list of exclusions. Here are the current exclusions:
 - `twitter.com`
 - `opac.rism.info/search?id=`: These point to an ID but they are correct
 - `www.bl.uk/manuscripts/`: Correcting links to BL digitized manuscripts will have to be a concerted effort once their website and collections are stable
