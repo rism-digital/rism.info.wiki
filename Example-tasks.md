@@ -139,6 +139,7 @@ The "Embed" code can be used directly from the host webpage (this is known to wo
 
 
 ### Forcing empty lines for spacing
+Like if text is running into images. Enter this on a separate line to force a blank line.
 `&nbsp;`
 
 ### Upcoming events
