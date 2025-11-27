@@ -14,3 +14,4 @@
     * [[Embedding Google spreadsheets|Example-tasks#embedding-google-spreadsheets]]
     * [[Forcing empty lines for spacing|Example-tasks#forcing-empty-lines-for-spacing]]
     * [[Upcoming events|Example-tasks#upcoming-events]]
+* [[Checking for dead links]]
