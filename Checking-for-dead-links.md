@@ -4,7 +4,7 @@ To find the list, go to [Actions](https://github.com/rism-digital/rism.info/acti
 
 <img width="280" height="107" alt="image" src="https://github.com/user-attachments/assets/329fee6b-399e-4c40-9d84-f942c693a75b" />
 
-Click on the title workflow title "Link Checker" ([example from November 23, 2025](https://github.com/rism-digital/rism.info/actions/runs/19611612274)) and it will take you to a list of the dead links.
+Click on the workflow title "Link Checker" and it will take you to a list of the dead links. ([Here is an example from November 23, 2025](https://github.com/rism-digital/rism.info/actions/runs/19611612274)). 
 
 ## Strategies
 1. Give preference to links that look stable. Sometimes going to the next level up is a better choice, such as the general digital collections page rather than a music-specific page, or the organization's page rather than a subpage.
