@@ -10,7 +10,9 @@ Click on the title workflow title "Link Checker" ([example from November 23, 202
 1. Give preference to links that look stable. Sometimes going to the next level up is a better choice, such as the general digital collections page rather than a music-specific page, or the organization's page rather than a subpage.
 2. If the page is no longer live (this happens to pages for events a lot), search for the page on the [Internet Archive's Wayback Machine](https://web.archive.org/). If given a choice of archived versions, select the link closest in time to when the page was created. For blog posts, consider whether the original readers would have seen the post before or after the conference. Generally, link to the archived version without comment.
 3. If no archived version is available, remove the link and double-check that the text still makes sense as it is. Keep changes to the text to a minimum. Included a commented note at the bottom of the page that explains what you did. For example:
+```
 <!-- https://blah.com no longer online; no archived version available. -->
+````
 
 ## Excluding links from the check
 Links can be muted so that they are ignored from the check. Add them to [the script here](https://github.com/rism-digital/rism.info/blob/staging/.github/workflows/link-checker.yml#L32) under `EXCLUDED_KEYWORDS:`. Make sure to periodically revisit the list in case there are changes or updates to the list of exclusions. Here are the current exclusions:
